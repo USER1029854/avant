@@ -1,0 +1,8 @@
+export CHAIN_ID=
+export RPC_URL=
+export ETHERSCAN_API_KEY=
+export PRIVATE_KEY=
+
+forge script script/FullDeployment.sol --slow --broadcast --chain-id $CHAIN_ID --etherscan-api-key $ETHERSCAN_API_KEY --verify --build-info --build-info-path deployment --rpc-url $RPC_URL
+
+forge verify-contract <ADDRESS> <CONTRACT> --etherscan-api-key $ETHERSCAN_API_KEY --verifier-url <VERIFIER_URL> --chain-id $CHAIN_ID --watch --optimizer-runs 20000 --compiler-version "v0.8.20+commit.a1b79de6" --constructor-args <CONSTRUCTOR_ARGS>

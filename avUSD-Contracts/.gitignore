@@ -1,0 +1,13 @@
+forge-cache
+out/
+.vscode
+.idea
+deployments
+
+broadcast/
+
+.env
+node_modules
+artifacts
+typechain-types
+cache
